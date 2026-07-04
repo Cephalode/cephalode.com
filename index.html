@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cephalode — Software, AI & Consulting. We build intelligent software: full-stack applications, AI automation, and cloud infrastructure." />
+  <meta name="author" content="Cephalode" />
+  <meta property="og:title" content="Cephalode — Software, AI & Consulting" />
+  <meta property="og:description" content="We build intelligent software: full-stack applications, AI automation, and cloud infrastructure." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cephalode.com" />
+  <title>Cephalode — Software, AI &amp; Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ======================= NAV BAR ======================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Cephalode home">
+        <svg class="nav__logo-icon" viewBox="0 0 48 48" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="navLogoGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#00d4ff"/>
+              <stop offset="1" stop-color="#14b8a6"/>
+            </linearGradient>
+          </defs>
+          <path d="M24 5c-7.7 0-14 5.9-14 13.2 0 3.6 1.5 6.8 3.9 9.2.5.5.6 1.2.4 1.8l-1.4 3.7c-.3.8.6 1.5 1.3 1l2.8-1.9c.5-.3 1.1-.4 1.6-.1 1.4.6 2.9.9 4.4.9s3-.3 4.4-.9c.5-.3 1.1-.2 1.6.1l2.8 1.9c.7.5 1.6-.2 1.3-1l-1.4-3.7c-.2-.6-.1-1.3.4-1.8 2.4-2.4 3.9-5.6 3.9-9.2C38 10.9 31.7 5 24 5z" fill="url(#navLogoGrad)"/>
+          <circle cx="19.5" cy="17" r="2.2" fill="#0a0e14"/>
+          <circle cx="28.5" cy="17" r="2.2" fill="#0a0e14"/>
+          <path d="M21 21.5c.8 1.2 1.8 1.8 3 1.8s2.2-.6 3-1.8" stroke="#0a0e14" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="nav__logo-text">Cephalode</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary navigation">
+        <a href="#services" class="nav__link">What We Do</a>
+        <a href="#work" class="nav__link">Our Work</a>
+        <a href="#stack" class="nav__link">Tech Stack</a>
+        <a href="#contact" class="nav__link">Contact</a>
+        <a href="#contact" class="btn btn--small btn--primary nav__cta">Get in Touch</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" id="hero">
+      <canvas class="hero__particles" id="particles" aria-hidden="true"></canvas>
+      <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+
+      <div class="hero__content reveal">
+        <span class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Software &middot; AI &middot; Consulting
+        </span>
+        <h1 class="hero__title">
+          We build <span class="text-gradient">intelligent</span><br />software.
+        </h1>
+        <p class="hero__subtitle">
+          Cephalode is a software development and consulting studio crafting full-stack
+          applications, AI automation pipelines, and resilient cloud infrastructure —
+          from concept to deployment.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">Get in Touch</a>
+          <a href="#work" class="btn btn--ghost">
+            See Our Work
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num">8+</span>
+            <span class="hero__stat-label">Open-Source Projects</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">6</span>
+            <span class="hero__stat-label">Core Technologies</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">∞</span>
+            <span class="hero__stat-label">Ideas in Ink</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#services" class="hero__scroll" aria-label="Scroll to content">
+        <span class="hero__scroll-text">Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ======================= WHAT WE DO ======================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">What We Do</span>
+          <h2 class="section__title">Services built to scale</h2>
+          <p class="section__desc">
+            From greenfield products to complex integrations, we deliver software that's
+            fast, maintainable, and intelligent by design.
+          </p>
+        </div>
+
+        <div class="cards services__grid">
+          <!-- Service 1 -->
+          <article class="card service reveal">
+            <div class="service__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="service__title">Custom Software Development</h3>
+            <p class="service__desc">
+              Full-stack web applications, APIs, and platforms. From concept to deployment,
+              we build products that are robust, scalable, and a pleasure to maintain.
+            </p>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="card service reveal">
+            <div class="service__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v1a3 3 0 0 1-2 2.8V16a4 4 0 0 1-4 4h-.5a2.5 2.5 0 0 1-5 0H8a4 4 0 0 1-4-4v-2.2A3 3 0 0 1 2 10V9a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4z"/><circle cx="9.5" cy="11" r="1"/><circle cx="14.5" cy="11" r="1"/><path d="M9.5 14.5c.8.7 1.7 1 2.5 1s1.7-.3 2.5-1"/></svg>
+            </div>
+            <h3 class="service__title">AI &amp; Automation</h3>
+            <p class="service__desc">
+              RAG systems, autonomous agents, chatbots, and intelligent automation pipelines
+              that turn raw data into decisions and eliminate repetitive work.
+            </p>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="card service reveal">
+            <div class="service__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3z"/><path d="M14 3h7v7h-7z"/><path d="M14 14h7v7h-7z"/><path d="M3 14h7v7H3z"/><path d="M10 6.5h4M17.5 10v4M6.5 10v4M10 17.5h4"/></svg>
+            </div>
+            <h3 class="service__title">Consulting &amp; Architecture</h3>
+            <p class="service__desc">
+              System design, technical strategy, DevOps, and infrastructure consulting.
+              We help teams make the right architectural calls — and ship with confidence.
+            </p>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="card service reveal">
+            <div class="service__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .5-9 6 6 0 0 0-11.6-1.5A4 4 0 0 0 6.5 19h11z"/><path d="M12 12v6M9.5 14.5L12 17l2.5-2.5"/></svg>
+            </div>
+            <h3 class="service__title">Web &amp; Cloud Infrastructure</h3>
+            <p class="service__desc">
+              Docker, Nix, CI/CD, and cloud deployment across multiple platforms. Reproducible,
+              automated, and production-grade infrastructure you can trust.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= OUR WORK ======================= -->
+    <section class="section section--alt" id="work">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Our Work</span>
+          <h2 class="section__title">Selected projects</h2>
+          <p class="section__desc">
+            A glimpse of what we've built — from AI-native platforms to developer tooling
+            and real-world client solutions.
+          </p>
+        </div>
+
+        <div class="cards work__grid">
+          <!-- Inkwell -->
+          <article class="card project reveal">
+            <div class="project__top">
+              <h3 class="project__name">Inkwell</h3>
+              <a class="project__gh" href="https://github.com/Cephalode/Inkwell" target="_blank" rel="noopener" aria-label="Inkwell on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">AI-powered document management &amp; study platform with RAG chat, summaries, mind maps, and knowledge graphs.</p>
+            <div class="project__tags">
+              <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Express</span><span class="tag">PostgreSQL</span>
+            </div>
+          </article>
+
+          <!-- Ganglion -->
+          <article class="card project reveal">
+            <div class="project__top">
+              <h3 class="project__name">Ganglion</h3>
+              <a class="project__gh" href="https://github.com/Cephalode/Ganglion" target="_blank" rel="noopener" aria-label="Ganglion on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">Multi-agent orchestration dashboard with graph-based visual control of autonomous coding agents.</p>
+            <div class="project__tags">
+              <span class="tag">Go</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span>
+            </div>
+          </article>
+
+          <!-- Octet -->
+          <article class="card project reveal">
+            <div class="project__top">
+              <h3 class="project__name">Octet</h3>
+              <a class="project__gh" href="https://github.com/Cephalode/Octet" target="_blank" rel="noopener" aria-label="Octet on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">Browser-native audio synthesizers with additive/wavetable/FM synthesis, FFT analysis, and AI sound design.</p>
+            <div class="project__tags">
+              <span class="tag">React</span><span class="tag">Web Audio API</span><span class="tag">TypeScript</span>
+            </div>
+          </article>
+
+          <!-- Agent Forge -->
+          <article class="card project reveal">
+            <div class="project__top">
+              <h3 class="project__name">Agent Forge</h3>
+              <a class="project__gh" href="https://github.com/Cephalode/Agent-Forge" target="_blank" rel="noopener" aria-label="Agent Forge on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">Plugin-based AI agent framework with shell ops, web browsing, memory, scheduling, and multi-agent orchestration.</p>
+            <div class="project__tags">
+              <span class="tag">Python</span><span class="tag">Docker</span><span class="tag">Playwright</span>
+            </div>
+          </article>
+
+          <!-- Harness -->
+          <article class="card project reveal">
+            <div class="project__top">
+              <h3 class="project__name">Harness</h3>
+              <a class="project__gh" href="https://github.com/Cephalode/Harness" target="_blank" rel="noopener" aria-label="Harness on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">Multi-team agentic coding harness with three-tier delegation for autonomous software development.</p>
+            <div class="project__tags">
+              <span class="tag">Go</span><span class="tag">Python</span>
+            </div>
+          </article>
+
+          <!-- Milton Pickleball Association -->
+          <article class="card project reveal">
+            <div class="project__top">
+              <h3 class="project__name">Milton Pickleball Association</h3>
+              <a class="project__gh" href="https://github.com/Cephalode/milton-pickleball" target="_blank" rel="noopener" aria-label="Milton Pickleball Association on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">Full web presence with WordPress site, custom AI chat API, and payment/campaign integrations.</p>
+            <div class="project__tags">
+              <span class="tag">FastAPI</span><span class="tag">PHP</span><span class="tag">WordPress</span>
+            </div>
+          </article>
+
+          <!-- Knowledge Vault -->
+          <article class="card project reveal">
+            <div class="project__top">
+              <h3 class="project__name">Knowledge Vault</h3>
+              <a class="project__gh" href="https://github.com/Cephalode/Knowledge-Vault" target="_blank" rel="noopener" aria-label="Knowledge Vault on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">Semantic search and REST API layer for Obsidian vaults with vector embeddings and full-text search.</p>
+            <div class="project__tags">
+              <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LanceDB</span>
+            </div>
+          </article>
+
+          <!-- Inkjet -->
+          <article class="card project reveal">
+            <div class="project__top">
+              <h3 class="project__name">Inkjet</h3>
+              <a class="project__gh" href="https://github.com/Cephalode/Inkjet" target="_blank" rel="noopener" aria-label="Inkjet on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">Multi-platform deal-hunting CLI suite for auction scraping, bundle key extraction, and price comparison.</p>
+            <div class="project__tags">
+              <span class="tag">Python</span><span class="tag">CLI</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= TECH STACK ======================= -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Tech Stack</span>
+          <h2 class="section__title">Tools we reach for</h2>
+          <p class="section__desc">
+            A polyglot toolkit. We pick the right technology for the problem — not the other way around.
+          </p>
+        </div>
+
+        <div class="stack__grid">
+          <div class="stack__col reveal">
+            <h3 class="stack__cat">Frontend</h3>
+            <div class="stack__pills">
+              <span class="pill">React</span><span class="pill">Next.js</span><span class="pill">TypeScript</span><span class="pill">Vite</span><span class="pill">Tailwind CSS</span>
+            </div>
+          </div>
+          <div class="stack__col reveal">
+            <h3 class="stack__cat">Backend</h3>
+            <div class="stack__pills">
+              <span class="pill">Go</span><span class="pill">Node.js / Express</span><span class="pill">Python / FastAPI</span><span class="pill">PHP</span>
+            </div>
+          </div>
+          <div class="stack__col reveal">
+            <h3 class="stack__cat">Databases</h3>
+            <div class="stack__pills">
+              <span class="pill">PostgreSQL</span><span class="pill">SQLite</span><span class="pill">LanceDB</span><span class="pill">pgvector</span><span class="pill">IndexedDB</span>
+            </div>
+          </div>
+          <div class="stack__col reveal">
+            <h3 class="stack__cat">AI / ML</h3>
+            <div class="stack__pills">
+              <span class="pill">RAG</span><span class="pill">Whisper</span><span class="pill">Embeddings</span><span class="pill">Agent Orchestration</span><span class="pill">GLM</span>
+            </div>
+          </div>
+          <div class="stack__col reveal">
+            <h3 class="stack__cat">Infrastructure</h3>
+            <div class="stack__pills">
+              <span class="pill">Docker</span><span class="pill">Nix</span><span class="pill">systemd</span><span class="pill">Vercel</span><span class="pill">Railway</span><span class="pill">Cloudflare</span>
+            </div>
+          </div>
+          <div class="stack__col reveal">
+            <h3 class="stack__cat">Tools</h3>
+            <div class="stack__pills">
+              <span class="pill">Playwright</span><span class="pill">Git</span><span class="pill">REST APIs</span><span class="pill">Web Audio API</span><span class="pill">OCR</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CONTACT ======================= -->
+    <section class="section section--alt" id="contact">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Contact</span>
+          <h2 class="section__title">Let's Build Something</h2>
+          <p class="section__desc">
+            Have a project in mind, or just want to explore what's possible? We'd love to hear from you.
+            Drop us a line and we'll get back within a day or two.
+          </p>
+        </div>
+
+        <div class="contact">
+          <a class="contact__email reveal" href="mailto:inquiries@cephalode.com">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            inquiries@cephalode.com
+          </a>
+
+          <form class="contact__form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Send Message
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+            <p class="form-note" id="formNote"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="footer">
+    <div class="footer__bg" aria-hidden="true"></div>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="footer__logo" aria-label="Cephalode home">
+          <svg viewBox="0 0 48 48" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00d4ff"/><stop offset="1" stop-color="#14b8a6"/>
+              </linearGradient>
+            </defs>
+            <path d="M24 5c-7.7 0-14 5.9-14 13.2 0 3.6 1.5 6.8 3.9 9.2.5.5.6 1.2.4 1.8l-1.4 3.7c-.3.8.6 1.5 1.3 1l2.8-1.9c.5-.3 1.1-.4 1.6-.1 1.4.6 2.9.9 4.4.9s3-.3 4.4-.9c.5-.3 1.1-.2 1.6.1l2.8 1.9c.7.5 1.6-.2 1.3-1l-1.4-3.7c-.2-.6-.1-1.3.4-1.8 2.4-2.4 3.9-5.6 3.9-9.2C38 10.9 31.7 5 24 5z" fill="url(#footerLogoGrad)"/>
+            <circle cx="19.5" cy="17" r="2.2" fill="#0a0e14"/>
+            <circle cx="28.5" cy="17" r="2.2" fill="#0a0e14"/>
+            <path d="M21 21.5c.8 1.2 1.8 1.8 3 1.8s2.2-.6 3-1.8" stroke="#0a0e14" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+          </svg>
+          <span>Cephalode</span>
+        </a>
+        <p class="footer__tagline">Intelligent software, inked with intent.</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer navigation">
+        <a href="#services">What We Do</a>
+        <a href="#work">Our Work</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer__social">
+        <a href="https://github.com/Cephalode" target="_blank" rel="noopener" aria-label="Cephalode on GitHub" class="footer__icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a href="mailto:inquiries@cephalode.com" aria-label="Email Cephalode" class="footer__icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 Cephalode. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
